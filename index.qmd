@@ -1,0 +1,19 @@
+---
+title: "policias"
+author: "nombre_apellido"
+format: html
+---
+```{r}
+#| label: cargar-bibliotecas
+library(tidyverse)
+library(knitr)
+```
+
+```{r}
+#| label: cargar-datos
+
+estadisticas  <- read.csv("C:/Users/C4L058/Downloads/estadisticaspoliciales2025.csv")
+```
+
+
+
